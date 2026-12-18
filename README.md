@@ -45,4 +45,4 @@ After installation, the **Spritesheet Generator** can be opened by navigating to
 - adds shortcut key item, configure in settings `Spritesheet Generator`, default is empty.
 - add fix to onion bug: https://github.com/ShannonHG/krita-spritesheet-generator/issues/10
    - Update, fix is now on main.
-- add krita 5 and 6 multi compatibility shim `qt_compat.py`. // seems like it's all just renamed calls so im hoping the func is still the same lol
+- add krita 5 and 6 multi compatibility shim `qt_compat.py`. // seems like it's all just renamed calls so im hoping those func is still the same lol
